@@ -1,5 +1,3 @@
-# FAQ
-
 ### Refresh rate of your github queries in grlc
 **Q:** Hi, I just changed my uri's. Github sees the new URI's, but grlc doesn't. How long does it approximately take for grlc to 'refresh'?
 
