@@ -2,9 +2,13 @@ This tutorial is a quick walkthrough for deploying your own Linked Data API usin
 
 ### Log into GitHub / create GitHub account
 
-Although 
+The first thing we'll need is to [log into GitHub](https://github.com/login). If you don't have a GitHub account, you'll be prompted to create one. Just follow the on-screen instructions.
 
 ### Create a repository for queries
+
+Once you're logged in, you'll see a dashboard screen similar to this one:
+
+<img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/github_dashboard.png'></img>
 
 ### Put your queries up in your repository
 
