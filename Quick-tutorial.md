@@ -31,6 +31,8 @@ Fill in the form to give your repository a name, and (optionally) a description.
 
 ### Put your queries up in your repository
 
+Next, we need to create one file inside our new repository for each query we want to transform into an API method. In order to do this, let's first get our query written in SPARQL (grlc supports much more than just SPARQL; but let's use it as a prototypical example). We'll type a SPARQL query that ...
+
 ### Endpoints
 
 ### Describing your queries further
