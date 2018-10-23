@@ -1,4 +1,15 @@
-This tutorial is a quick walkthrough for deploying your own Linked Data API using grlc. Since we'll be using [grlc's public instance](http://grlc.io/), you don't need to install anything; a [GitHub account](https://github.com/join) will do.
+This tutorial is a quick walkthrough for deploying your own Linked Data API using grlc. Since we'll be using [grlc's public instance](http://grlc.io/), you don't need to install anything; a [GitHub account](https://github.com/join) will do (although sharing queries on GitHub is not mandatory, it's the easiest way to get SPARQL-based APIs quickly up and running). Having your own SPARQL endpoint is optional.
+
+This is the magic recipe (click on the links for further detail):
+
+1. [Log into GitHub / create GitHub account](#log-into-github-create-github-account)
+2. Create a repository for queries
+3. Put your queries up in your repository
+4. Endpoints
+5. Describing your queries further
+6. Create your Linked Data API
+7. Using your Linked Data API
+8. Further steps
 
 ### Log into GitHub / create GitHub account
 
