@@ -19,15 +19,15 @@ The first thing we'll need is to [log into GitHub](https://github.com/login). If
 
 Once you're logged in, you'll see a dashboard screen similar to this one:
 
-<center><img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/github_dashboard.png'></img></center>
+<div style="text-align:center"><img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/github_dashboard.png'/></div>
 
 To create a new repository, click on the '''+''' sign in the top right corner of the screen, and then click on `New repository`.
 
-<center><img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/new_repository.png'></img></center>
+<div style="text-align:center"><img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/new_repository.png'/></div>
 
 Fill in the form to give your repository a name, and (optionally) a description. You can keep the rest of the defaults. Make sure the visibility is set to `Public` (grlc will need this to access the queries we'll store in the repo). When done, click on `Create repository`.
 
-<center><img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/new_repository_form.png'></img></center>
+<div style="text-align:center"><img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/new_repository_form.png'/></div>
 
 ### Put your queries up in your repository
 
