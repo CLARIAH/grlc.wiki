@@ -8,7 +8,6 @@ This is the magic recipe (click on the links for further detail):
 4. [Endpoints](#endpoints)
 5. [Create your Linked Data API](#create-your-linked-data-api)
 6. [Using your Linked Data API](#using-your-linked-data-api)
-7. [Describing your queries further](#describing-your-queries-further)
 8. [Further steps](#further-steps)
 
 If after following this steps you don't manage to have a working API, please let us know on [gitter](https://gitter.im/grlc/Lobby#)
@@ -89,9 +88,53 @@ That's it! This puts our new query up on GitHub, making it available for deferen
 
 ### Create your Linked Data API
 
+Creating your Linked Data API with the query we just stored is really easy by using a grlc instance. Assuming we'll use the public one at http://grlc.io, everything we need to do is to direct our browser to the following address by typing it in the browser address bar:
+
+http://grlc.io/api/username/repo/
+
+This changes for every user and repository name; for me, given that my username is ``albertmeronyo`` and my repo ``my-linked-data-api``, I need to go to:
+
+http://grlc.io/api/albertmeronyo/my-linked-data-api/
+
+If all goes well, grlc will craft a nice API documentation page similar to this one:
+
+<img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/api-docs.png'/>
+
+For the developers: if you're just interested in the JSON OpenAPI spec, you can find that at http://grlc.io/api/username/repo/spec, for example http://grlc.io/api/albertmeronyo/my-linked-data-api/spec
+
 ### Using your Linked Data API
 
-### Describing your queries further
+Besides creating API documentation and specifications from SPARQL queries, grlc can also execute those queries for you as simple HTTP requests. There are many ways of achieving this; the easiest is to click anywhere in the method ``myquery`` (or whatever name we gave it), which will show the following details:
 
+<img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/method.png'/>
+
+If we now click on ``Try it out``, the following will show (letting us change the endpoint URI, which is the only parameter this query takes). There, we can click on ``Execute``:
+
+<img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/try-it-out.png'/>
+
+And voila! After a few moments, if we scroll down we'll see the results from the endpoint listed next to the response code from the server:
+
+<img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/results.png'/>
+
+There are many other ways of using these results. For instance, if you click on ``Download`` you'll get a file with the whole list of results from the endpoint for further processing. Another way of triggering the exeuction of the query is to use its full URI in any HTTP client, like your browser. Go ahead and write in your browser's address bar:
+
+http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery
+(or your own http://grlc.io/api/username/repo/myquery)
+
+You can control the format in which grlc resturns these results by simply adding the corresponding extension to the URI; all the following work:
+
+http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.csv
+http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.html
+http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.json
+(again, try with your own username/repo)
+
+You can try all these from any other HTTP client, like `curl` on your command line:
+
+```
+curl -X GET -H'Accept: text/csv' http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery
+```
 
 ### Further steps
+
+There much more grlc can do for you in building APIs for Linked Data resources. Try repeating steps 3 to 5 to add as many queries to your API as you want. Please refer to the pages on [[parameter mapping|Parameter mapping]] and [[query decorators|Query decorators]] to fully leverage all grlc API capabilities!
+
