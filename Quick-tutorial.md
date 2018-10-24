@@ -118,15 +118,15 @@ And voila! After a few moments, if we scroll down we'll see the results from the
 
 There are many other ways of using these results. For instance, if you click on ``Download`` you'll get a file with the whole list of results from the endpoint for further processing. Another way of triggering the exeuction of the query is to use its full URI in any HTTP client, like your browser. Go ahead and write in your browser's address bar:
 
-http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery
-(or your own http://grlc.io/api/username/repo/myquery)
+- http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery
+- (or your own http://grlc.io/api/username/repo/myquery)
 
 You can control the format in which grlc resturns these results by simply adding the corresponding extension to the URI; all the following work:
 
-http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.csv
-http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.html
-http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.json
-(again, try with your own username/repo)
+- http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.csv
+- http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.html
+- http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.json
+- (again, try with your own username/repo)
 
 You can try all these from any other HTTP client, like `curl` on your command line:
 
