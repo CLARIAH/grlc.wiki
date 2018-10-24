@@ -23,7 +23,7 @@ Once you're logged in, you'll see a dashboard screen similar to this one:
 
 <img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/github_dashboard.png'/>
 
-To create a new repository, click on the '''+''' sign in the top right corner of the screen, and then click on `New repository`.
+To create a new repository, click on the **+** sign in the top right corner of the screen, and then click on `New repository`.
 
 <img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/new_repository.png'/>
 
@@ -51,13 +51,13 @@ SELECT ?band_label {
 } ORDER BY ?band_label
 ```
 
-You can try out this query at the [DBpedia SPARQL endpoint](http://dbpedia.org/sparql), or with the assistance of the handy [YASGUI editor](http://yasgui.org/short/NhsuHRHFc) (I've typed it there for you). It's really important for grlc to ''not'' forget any prefixes, so double check you've declared all prefixes used in your queries.
+You can try out this query at the [DBpedia SPARQL endpoint](http://dbpedia.org/sparql), or with the assistance of the handy [YASGUI editor](http://yasgui.org/short/NhsuHRHFc) (I've typed it there for you). It's really important for grlc to **not** forget any prefixes, so double check you've declared all prefixes used in your queries.
 
 Once you're sure the query returns results, we'll put it up on your GitHub repo. To do this, click on ``Create new file`` in the repository page.
 
 <img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/new_file.png'/>
 
-After this, you'll see the file editor. Give your file a name first; it's improtant you end up with ''.rq'' or ''.sparql'', so grlc knows its contents is actually a SPARQL query.
+After this, you'll see the file editor. Give your file a name first; it's improtant you end up with **.rq** or **.sparql**, so grlc knows its contents is actually a SPARQL query.
 
 <img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/file_name.png'/>
 
