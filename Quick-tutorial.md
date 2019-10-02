@@ -56,7 +56,7 @@ Once you're sure the query returns results, we'll put it up on your GitHub repo.
 
 <img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/new_file.png'/>
 
-After this, you'll see the file editor. Give your file a name first; it's improtant you end up with **.rq** or **.sparql**, so grlc knows its contents is actually a SPARQL query.
+After this, you'll see the file editor. Give your file a name first; it's important you end up with **.rq** or **.sparql**, so grlc knows its contents is actually a SPARQL query.
 
 <img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/file_name.png'/>
 
