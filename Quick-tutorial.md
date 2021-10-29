@@ -8,6 +8,7 @@ This is the magic recipe (click on the links for further detail):
 4. [Endpoints](#endpoints)
 5. [Create your Linked Data API](#create-your-linked-data-api)
 6. [Using your Linked Data API](#using-your-linked-data-api)
+7. [Linked Data Fragments compatibility](#linked-data-fragments-compatibility)
 8. [Further steps](#further-steps)
 
 If after following this steps you don't manage to have a working API, please let us know on [gitter](https://gitter.im/grlc/Lobby#)
