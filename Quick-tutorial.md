@@ -134,6 +134,38 @@ You can try all these from any other HTTP client, like `curl` on your command li
 curl -X GET -H'Accept: text/csv' http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery
 ```
 
+### Linked Data Fragments compatibility
+
+Besides standard SPARQL endpoints, grlc is compatible with Linked Data Fragments (LDF) servers. TPF (Triple Pattern Fragment) queries that are understood by LDF servers work a bit differently from SPARQL queries in grlc:
+
+1. The ``endpoint`` parameter works exactly the same; the only difference is that the provided URL needs to be a LDF compatible API instead of a SPARQL endpoint. For example:
+
+```
+#+ endpoint: http://fragments.dbpedia.org/2016-04/en
+```
+
+2. Files with TPF queries inside of them (instead of SPARQL queries) must have the ``.tpf`` file extension
+3. Most basic query decorators from the SPARQL version will work; but the query follows a different syntax as it needs to provide values for the subject, predicate, and object parameters of the TPF. The following example is a valid TPF query (empty parameters work like SPARQL variables, i.e. any value is a valid binding):
+
+```
+subject=http://dbpedia.org/resource/Led_Zeppelin
+predicate=
+object=
+```
+
+A full-blown LDF example, then, could be a file in your repository named ``fragments.tpf`` with the following contents:
+
+```
+#+ endpoint: http://fragments.dbpedia.org/2016-04/en
+#+ summary: Led Zeppelin dbpedia triples
+#+ tags:
+#+   - Music bands
+
+subject=http://dbpedia.org/resource/Led_Zeppelin
+predicate=
+object=
+```
+
 ### Further steps
 
 There much more grlc can do for you in building APIs for Linked Data resources. Try repeating steps 3 to 5 to add as many queries to your API as you want. Please refer to the pages on [[parameter mapping|Parameter mapping]] and [[query decorators|Query decorators]] to fully leverage all grlc API capabilities!
