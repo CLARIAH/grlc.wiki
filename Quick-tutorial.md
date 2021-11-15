@@ -134,6 +134,26 @@ You can try all these from any other HTTP client, like `curl` on your command li
 ```
 curl -X GET -H'Accept: text/csv' http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery
 ```
+### Using grlc from Python
+Being written in python itself, it is easy to use grlc from python. Here we show how to use grlc to run a SPARQL query which is stored on github, and load the data as a pandas data frame:
+```python
+import pandas as pd
+from io import StringIO
+
+import grlc
+import grlc.utils as utils
+
+user = 'CLARIAH'
+repo = 'grlc-queries'
+query_name = 'description'
+acceptHeader = 'text/csv'
+
+data, code, headers = utils.dispatch_query(user, repo, query_name, acceptHeader=acceptHeader)
+
+data_grlc = pd.read_csv(StringIO(data))
+data_grlc.head(10)
+```
+A full example can be seen [here](https://github.com/CLARIAH/grlc/blob/master/doc/notebooks/GrlcFromNotebook.ipynb).
 
 ### Linked Data Fragments compatibility
 
