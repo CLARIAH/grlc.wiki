@@ -117,12 +117,12 @@ And voila! After a few moments, if we scroll down we'll see the results from the
 
 <img src='https://github.com/CLARIAH/grlc/raw/master/doc/img/results.png'/>
 
-There are many other ways of using these results. For instance, if you click on ``Download`` you'll get a file with the whole list of results from the endpoint for further processing. Another way of triggering the exeuction of the query is to use its full URI in any HTTP client, like your browser. Go ahead and write in your browser's address bar:
+There are many other ways of using these results. For instance, if you click on ``Download`` you'll get a file with the whole list of results from the endpoint for further processing. Another way of triggering the execution of the query is to use its full URI in any HTTP client, like your browser. Go ahead and write in your browser's address bar:
 
 - http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery
 - (or your own http://grlc.io/api/username/repo/myquery)
 
-You can control the format in which grlc resturns these results by simply adding the corresponding extension to the URI; all the following work:
+You can control the format in which grlc returns these results by simply adding the corresponding extension to the URI; all the following work:
 
 - http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.csv
 - http://grlc.io/api/albertmeronyo/my-linked-data-api/myquery.html
@@ -189,5 +189,5 @@ object=
 
 ### Further steps
 
-There much more grlc can do for you in building APIs for Linked Data resources. Try repeating steps 3 to 5 to add as many queries to your API as you want. Please refer to the pages on [[parameter mapping|Parameter mapping]] and [[query decorators|Query decorators]] to fully leverage all grlc API capabilities!
+There's much more grlc can do for you in building APIs for Linked Data resources. Try repeating steps 3 to 5 to add as many queries to your API as you want. Please refer to the pages on [[parameter mapping|Parameter mapping]] and [[query decorators|Query decorators]] to fully leverage all grlc API capabilities!
 
