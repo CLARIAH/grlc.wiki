@@ -61,7 +61,7 @@ SELECT ?band ?album ?genre WHERE {
 ```
 The variable `?_placeholder` takes a literal of space-separated IRIs, which are then bound individually in the query. It has an upper limit of 100 IRIs.
 
-This query creates an API with could produce our desired list of will produce producing a list of [rock and alternative rock bands and albums](https://dev.grlc.io/api-git/c-martinez/sparql-tricks/multi-value?endpoint=https://dbpedia.org/sparql&placeholder=http://dbpedia.org/resource/Alternative_rock%20http://dbpedia.org/resource/Rock_music
+This query creates an API with could produce our desired list of will produce producing a list of [rock and alternative rock bands and albums](https://grlc.io/api-git/c-martinez/sparql-tricks/multi-value?endpoint=https://dbpedia.org/sparql&placeholder=http://dbpedia.org/resource/Alternative_rock%20http://dbpedia.org/resource/Rock_music
 )
 
 Although this is not (strictly speaking) a functionality that grlc provides, we thought this method could be useful for many grlc users. 
