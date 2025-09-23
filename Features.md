@@ -1,4 +1,4 @@
-This is a list grlc features:
+This is a list of `grlc`'s features:
 
 - Request parameter mappings into SPARQL: grlc is compliant with [BASIL's convention](https://github.com/the-open-university/basil/wiki/SPARQL-variable-name-convention-for-WEB-API-parameters-mapping) on how to map GET/POST request parameters into SPARQL
 - Automatic, user customizable population of parameter values in swagger-ui's dropdown menus via SPARQL triple pattern querying
